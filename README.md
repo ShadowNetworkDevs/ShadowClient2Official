@@ -1,2 +1,12 @@
-# ShadowClient2Official
-The official download page for Shadow Client 2! (the new shadownetclient which is 1.19.4)
+# ShadowClient2tOfficial
+
+The official download page for Shadow Client 2!  
+Client Made By MrNorshare & the_real_steve3
+
+## Released Versions
+
+- v1.0
+
+## Coming Soon
+
+- v1.1
