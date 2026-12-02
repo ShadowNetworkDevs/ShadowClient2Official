@@ -1,4 +1,4 @@
-# ShadowClient2tOfficial
+# ShadowClient2Official
 
 The official download page for Shadow Client 2!  
 Client Made By MrNorshare & the_real_steve3
